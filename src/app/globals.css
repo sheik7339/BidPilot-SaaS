@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand-orange: #F97316;
+  --color-brand-yellow: #FACC15;
+  --color-brand-blue: #3B82F6;
+  --color-charcoal-dark: #0A0D14;
+  --color-charcoal-light: #161A23;
+  --color-slate-card: #1C212B;
+  --color-slate-hover: #252B36;
+  --color-border-dark: rgba(255, 255, 255, 0.08);
+  --color-accent-blue: #1D4ED8;
+  
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+:root {
+  --background: #0A0D14; /* Deep charcoal */
+  --foreground: #F8FAFC; /* Off-white for text */
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+  overflow-x: hidden;
+}
+
+.bg-blueprint {
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+  background-position: center center;
+}
+
+.bg-blueprint-large {
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+  background-size: 200px 200px;
+  background-position: center center;
+}
+
+.glass-panel {
+  background: rgba(28, 33, 43, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--color-border-dark);
+}
+
+.glass-nav {
+  background: rgba(10, 13, 20, 0.7);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--color-border-dark);
+}
+
+.text-gradient {
+  background: linear-gradient(to right, #F97316, #FACC15);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gradient-blue {
+  background: linear-gradient(to right, #60A5FA, #3B82F6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+@keyframes scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100%); }
+}
+
+.animate-scanline {
+  animation: scanline 8s linear infinite;
+}
